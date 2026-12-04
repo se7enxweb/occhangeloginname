@@ -1,6 +1,6 @@
 {
-    "name": "opencontent/occhangeloginname-ls",
-    "description": "OpenContent Change Login Name",
+    "name": "se7enxweb/occhangeloginname",
+    "description": "Lets Exponential administrators change user login names.",
     "type": "exponential-extension",
     "authors": [        
         {
